@@ -3,11 +3,11 @@ export interface Friend { id: string; name: string; url: string; description: st
 
 export const friendsData: Friend[] = [
   {
-    "id": "amiya",
-    "name": "罗德岛 PRTS",
-    "description": "记录泰拉大陆的各项数据与前文明遗迹，愿源石的阴霾早日散去。",
-    "avatar": "https://bu.dusays.com/2026/03/24/69c1e38b4c370.jpg",
-    "url": "https://prts.wiki/",
-    "themeColor": "rgba(16, 185, 129, 0.5)"
-  },
+    "id": "friend_1796589672232",
+    "name": "AMXDD的网址导航",
+    "url": "https://amxdd.cc",
+    "avatar": "https://1820159638.cdn.123clouddisk.com/1820159638/yk6baz03t0m000dlnm5s35cyquv1sqfiDIYvDdeyBIQwBcxvDwYxBIFx.png",
+    "description": "这位朋友很神秘，什么都没写。",
+    "themeColor": "#6366f1"
+  }
 ];
